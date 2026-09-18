@@ -3,7 +3,7 @@
 Mobile-first marketing website for **TKS Financial Services**, a virtual tax-preparation
 business in Houston, Texas. Built with React + Vite + TypeScript, hosted on Netlify.
 
-- **Live site:** _add the Netlify URL here after the first deploy_
+- **Live site:** https://tks-financial-services.netlify.app
 - **Stack:** React 19, React Router 7, Vite 8, TypeScript, plain CSS (no UI framework)
 - **Forms:** Netlify Forms (contact form, honeypot spam protection, custom thank-you page)
 - **No backend, no database, no environment variables required**
