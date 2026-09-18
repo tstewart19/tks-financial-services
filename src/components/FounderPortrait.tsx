@@ -11,7 +11,7 @@ import './FounderPortrait.css'
  *      for faster loading — it is used automatically when present.
  *   3. Set HAS_PORTRAIT below to true.
  */
-const HAS_PORTRAIT = false
+const HAS_PORTRAIT = true
 
 export default function FounderPortrait({ compact = false }: { compact?: boolean }) {
   return (
