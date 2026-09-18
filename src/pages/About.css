@@ -1,0 +1,25 @@
+.about-story {
+  display: grid;
+  gap: var(--s-6);
+}
+.about-story__copy h2 {
+  font-size: 1.6rem;
+  margin-top: var(--s-5);
+}
+.about-story__copy h2:first-child {
+  margin-top: 0;
+}
+.about-story__copy p {
+  color: var(--text);
+}
+@media (min-width: 900px) {
+  .about-story {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: var(--s-8);
+    align-items: start;
+  }
+  .about-story__media {
+    position: sticky;
+    top: calc(var(--header-h) + 1.5rem);
+  }
+}

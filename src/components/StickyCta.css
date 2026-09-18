@@ -1,0 +1,36 @@
+.sticky-cta {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 0.6rem;
+  padding: 0.6rem var(--gutter);
+  padding-bottom: calc(0.6rem + env(safe-area-inset-bottom, 0px));
+  background: rgba(255, 248, 232, 0.98);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top: 1px solid var(--border);
+}
+.sticky-cta .btn {
+  min-height: 2.9rem;
+  padding-inline: 0.75rem;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+@media (max-width: 359px) {
+  .sticky-cta {
+    gap: 0.4rem;
+  }
+  .sticky-cta .btn {
+    font-size: 0.85rem;
+    padding-inline: 0.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .sticky-cta {
+    display: none;
+  }
+}

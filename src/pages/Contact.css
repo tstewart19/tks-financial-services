@@ -1,0 +1,213 @@
+.contact-actions {
+  display: grid;
+  gap: var(--s-4);
+}
+.contact-action h2 {
+  font-size: 1.4rem;
+  margin-bottom: var(--s-2);
+}
+.contact-action p {
+  color: var(--text-muted);
+  margin-bottom: var(--s-4);
+}
+.contact-action .notice {
+  margin-top: var(--s-2);
+}
+@media (min-width: 768px) {
+  .contact-actions {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--s-5);
+  }
+}
+
+.contact-grid {
+  display: grid;
+  gap: var(--s-6);
+}
+.contact-form-wrap h2 {
+  margin-bottom: var(--s-2);
+}
+.contact-warning {
+  margin-block: var(--s-4) var(--s-5);
+}
+@media (min-width: 960px) {
+  .contact-grid {
+    grid-template-columns: 1.4fr 0.8fr;
+    gap: var(--s-8);
+    align-items: start;
+  }
+  .contact-details {
+    position: sticky;
+    top: calc(var(--header-h) + 1.5rem);
+  }
+}
+
+/* Form */
+.contact-form {
+  display: grid;
+  gap: var(--s-4);
+}
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.field-row {
+  display: grid;
+  gap: var(--s-4);
+}
+@media (min-width: 560px) {
+  .field-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.field {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.field label,
+.field legend {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--green-deep);
+  padding: 0;
+}
+.optional {
+  font-weight: 500;
+  color: var(--text-muted);
+}
+.field input[type='text'],
+.field input[type='email'],
+.field input[type='tel'],
+.field select,
+.field textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 1rem;
+  padding: 0.8rem 0.95rem;
+  min-height: 3rem;
+  border: 1px solid rgba(37, 42, 39, 0.28);
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--text);
+}
+.field select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23174C3C' stroke-width='2'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.9rem center;
+  padding-right: 2.5rem;
+}
+.field textarea {
+  resize: vertical;
+  min-height: 7rem;
+}
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-color: var(--green);
+}
+.field [aria-invalid='true'] {
+  border-color: var(--error);
+}
+.field__error {
+  color: var(--error);
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin: 0;
+}
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+.choice {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-weight: 500 !important;
+  color: var(--text) !important;
+  cursor: pointer;
+  min-height: 2.75rem;
+  align-items: center;
+}
+.choice input {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--green);
+  flex-shrink: 0;
+  margin: 0;
+}
+.choice--consent {
+  align-items: flex-start;
+  font-size: 0.925rem;
+  line-height: 1.5;
+}
+.choice--consent input {
+  margin-top: 0.2rem;
+}
+
+/* Details aside */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--s-4);
+}
+.contact-list > li {
+  display: flex;
+  gap: var(--s-3);
+  margin: 0;
+  padding: var(--s-4);
+  background: var(--beige-light);
+  border-radius: var(--radius);
+}
+.contact-list > li > div {
+  display: grid;
+  gap: 0.15rem;
+  min-width: 0;
+}
+.contact-list strong {
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+}
+.contact-list a {
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+.contact-list__icon {
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: var(--white);
+  color: var(--green);
+}
+.hours {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-3);
+  margin: 0;
+  font-size: 0.95rem;
+}
+.hours li span:last-child {
+  text-align: right;
+}

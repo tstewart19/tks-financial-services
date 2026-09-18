@@ -1,0 +1,81 @@
+.portrait {
+  margin: 0;
+  max-width: 22rem;
+  margin-inline: auto;
+  width: 100%;
+}
+.portrait--compact {
+  max-width: 18rem;
+}
+.portrait__frame {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  box-shadow: var(--shadow-md);
+  background: var(--beige);
+}
+.portrait__frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid rgba(198, 161, 91, 0.45);
+  pointer-events: none;
+}
+.portrait__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.portrait__placeholder {
+  position: absolute;
+  inset: 0;
+}
+.portrait__art {
+  width: 100%;
+  height: 100%;
+}
+.portrait__label {
+  position: absolute;
+  left: 50%;
+  bottom: 1.25rem;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 248, 232, 0.92);
+  color: var(--green-deep);
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.portrait__label small {
+  font-weight: 500;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+}
+.portrait__caption {
+  display: flex;
+  flex-direction: column;
+  margin-top: var(--s-3);
+  text-align: center;
+  line-height: 1.3;
+}
+.portrait__caption strong {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--green-deep);
+}
+.portrait__caption span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+@media (min-width: 900px) {
+  .portrait {
+    max-width: 26rem;
+  }
+}

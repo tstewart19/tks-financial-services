@@ -1,0 +1,8 @@
+# TKS Financial Services
+# Replace the sitemap domain once the final domain is connected.
+User-agent: *
+Allow: /
+Disallow: /thank-you
+Disallow: /forms.html
+
+Sitemap: https://www.tksfinancialservices.com/sitemap.xml

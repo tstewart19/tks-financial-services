@@ -1,0 +1,228 @@
+/* Announcement bar */
+.announce {
+  background: var(--green-deep);
+  color: var(--text-on-dark);
+  font-size: 0.9rem;
+  text-align: center;
+}
+.announce__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 0.75rem;
+  padding-block: 0.5rem;
+}
+.announce__link {
+  color: var(--gold);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.announce__link:hover {
+  color: #e0c283;
+}
+
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 248, 232, 0.97);
+  backdrop-filter: saturate(160%) blur(10px);
+  -webkit-backdrop-filter: saturate(160%) blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  min-height: var(--header-h);
+}
+.header__brand {
+  text-decoration: none;
+  color: var(--green-deep);
+  flex-shrink: 0;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--green);
+}
+.logo--light {
+  color: var(--white);
+}
+.logo__mark {
+  display: inline-flex;
+  color: var(--green);
+}
+.logo--light .logo__mark {
+  color: var(--white);
+}
+.logo--light .logo__mark rect {
+  fill: rgba(255, 255, 255, 0.12);
+}
+.logo__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+.logo__name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.35rem;
+  letter-spacing: 0.02em;
+  color: var(--green-deep);
+}
+.logo__sub {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+}
+.logo--light .logo__name {
+  color: var(--white);
+}
+.logo--light .logo__sub {
+  color: var(--gold);
+}
+
+.header__nav {
+  display: none;
+}
+.header__nav ul {
+  list-style: none;
+  display: flex;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+}
+.header__nav li {
+  margin: 0;
+}
+.header__nav a {
+  display: inline-block;
+  white-space: nowrap;
+  padding: 0.5rem 0.65rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--charcoal);
+}
+.header__nav a:hover {
+  background: var(--beige-light);
+  color: var(--green-deep);
+}
+.header__nav a.is-active {
+  color: var(--green-deep);
+  background: var(--green-soft);
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.header__actions .btn {
+  white-space: nowrap;
+}
+.header .header__portal,
+.header .header__book {
+  display: none;
+}
+.header__toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--green-deep);
+  cursor: pointer;
+}
+
+/* Mobile menu panel */
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  top: var(--header-h);
+  background: var(--cream);
+  z-index: 49;
+  padding: var(--s-5) var(--gutter) var(--s-8);
+  overflow-y: auto;
+  border-top: 1px solid var(--border);
+}
+.mobile-menu[hidden] {
+  display: none;
+}
+.mobile-menu ul {
+  list-style: none;
+  margin: 0 0 var(--s-5);
+  padding: 0;
+}
+.mobile-menu li {
+  margin: 0;
+}
+.mobile-menu li + li {
+  border-top: 1px solid var(--border);
+}
+.mobile-menu a:not(.btn) {
+  display: block;
+  padding: 0.95rem 0.25rem;
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--green-deep);
+}
+.mobile-menu a.is-active {
+  color: var(--gold-deep);
+}
+.mobile-menu__actions {
+  display: grid;
+  gap: var(--s-3);
+}
+.mobile-menu__contact {
+  margin-top: var(--s-5);
+  text-align: center;
+  color: var(--text-muted);
+}
+
+@media (min-width: 640px) {
+  .header .header__book {
+    display: inline-flex;
+  }
+}
+
+@media (min-width: 1024px) {
+  .header__nav {
+    display: block;
+  }
+  .header .header__book {
+    display: inline-flex;
+  }
+  .header__toggle,
+  .mobile-menu {
+    display: none;
+  }
+}
+/* Between 1024 and 1199px there is less room: tighter nav, portal button from 1140px */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .header__nav a {
+    font-size: 0.875rem;
+    padding: 0.45rem 0.5rem;
+  }
+  .header__actions .btn--sm {
+    padding-inline: 0.85rem;
+    font-size: 0.875rem;
+  }
+}
+@media (min-width: 1140px) {
+  .header .header__portal {
+    display: inline-flex;
+  }
+}

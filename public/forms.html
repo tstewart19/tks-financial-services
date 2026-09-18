@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>Netlify form definitions — not a public page</title>
+  </head>
+  <body>
+    <!--
+      This static file exists ONLY so Netlify's build bots can detect the
+      contact form. The React app posts to it with matching field names.
+      Field names here MUST match src/pages/Contact.tsx exactly.
+    -->
+    <form name="contact" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input name="bot-field" />
+      <input type="text" name="first-name" />
+      <input type="text" name="last-name" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="radio" name="contact-method" value="Email" />
+      <select name="service"><option>Individual tax return</option></select>
+      <input type="radio" name="client-type" value="New client" />
+      <textarea name="message"></textarea>
+      <input type="checkbox" name="consent" value="yes" />
+    </form>
+  </body>
+</html>

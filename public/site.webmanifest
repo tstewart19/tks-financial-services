@@ -1,0 +1,11 @@
+{
+  "name": "TKS Financial Services",
+  "short_name": "TKS",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "theme_color": "#0E352A",
+  "background_color": "#FFF8E8",
+  "display": "browser"
+}
