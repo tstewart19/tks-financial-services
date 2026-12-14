@@ -69,7 +69,7 @@ export default function Seo({ title, description, path, jsonLd = [], noIndex }: 
       '@id': `${base}/#business`,
       name: siteConfig.businessName,
       description:
-        'Virtual, judgment-free individual and Schedule C tax preparation for busy individuals, working families, gig workers, and small business owners in Houston, Texas and nationwide.',
+        'Virtual, judgment-free individual and Schedule C tax preparation for busy individuals, working families, gig workers, and small business owners in Chicago, Illinois and nationwide.',
       url: base,
       image,
       email: siteConfig.email,
@@ -82,8 +82,8 @@ export default function Seo({ title, description, path, jsonLd = [], noIndex }: 
         addressCountry: 'US',
       },
       areaServed: [
-        { '@type': 'City', name: 'Houston' },
-        { '@type': 'State', name: 'Texas' },
+        { '@type': 'City', name: 'Chicago' },
+        { '@type': 'State', name: 'Illinois' },
         { '@type': 'Country', name: 'United States' },
       ],
       priceRange: '$$',
