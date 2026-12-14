@@ -30,8 +30,8 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contact & Book an Appointment — Virtual Tax Preparation Houston"
-        description="Book a virtual tax appointment or send a question to TKS Financial Services in Houston, Texas. Phone, email, business hours, and secure client portal access."
+        title="Contact & Book an Appointment — Virtual Tax Preparation Chicago"
+        description="Book a virtual tax appointment or send a question to TKS Financial Services in Chicago, Illinois. Phone, email, business hours, and secure client portal access."
         path="/contact"
         jsonLd={[
           {
