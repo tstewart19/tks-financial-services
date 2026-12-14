@@ -49,7 +49,7 @@ export const siteConfig = {
    * or Acuity link, and the secure portal login page).
    * All tax-document uploads must go through the portal — never email.
    */
-  bookingUrl: 'TODO_BOOKING_URL',
+  bookingUrl: 'https://calendly.com/info-tksfinancialservicesllc/30min',
   clientPortalUrl: 'https://form.jotform.com/263468675656172',
 
   /** Public site URL (used for SEO, sitemap, and social sharing). */
