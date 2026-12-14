@@ -85,12 +85,12 @@ export default function Terms() {
         To the fullest extent permitted by law, {siteConfig.businessName} will not be liable for
         any indirect, incidental, or consequential damages arising from your use of, or inability
         to use, this website or its content. [TODO: Attorney to confirm limitation language
-        appropriate under Texas law.]
+        appropriate under Illinois law.]
       </p>
 
       <h2>Governing law</h2>
       <p>
-        These terms are governed by the laws of the State of Texas, without regard to its
+        These terms are governed by the laws of the State of Illinois, without regard to its
         conflict-of-laws rules. [TODO: Attorney to confirm venue and dispute-resolution
         provisions.]
       </p>
