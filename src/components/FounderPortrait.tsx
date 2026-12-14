@@ -19,10 +19,9 @@ export default function FounderPortrait({ compact = false }: { compact?: boolean
       <div className="portrait__frame">
         {HAS_PORTRAIT ? (
           <picture>
-            <source srcSet="/images/tikara-portrait.webp" type="image/webp" />
             <img
               src="/images/tikara-portrait.jpg"
-              alt={`${siteConfig.founderName}, founder of ${siteConfig.businessName}, smiling in a bright, calm workspace`}
+              alt={`${siteConfig.founderName}, founder of ${siteConfig.businessName}, smiling`}
               width={1200}
               height={1500}
               loading={compact ? 'lazy' : 'eager'}
