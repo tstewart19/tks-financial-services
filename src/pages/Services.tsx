@@ -11,7 +11,7 @@ export default function Services() {
     <>
       <Seo
         title="Tax Preparation Services — Individual, Schedule C, Gig Worker & Senior Returns"
-        description="Individual, Schedule C, gig-worker, beauty and barber professional, senior, and prior-year tax preparation in Houston and virtually nationwide. Plain-English service from TKS Financial Services."
+        description="Individual, Schedule C, gig-worker, beauty and barber professional, senior, and prior-year tax preparation in Chicago and virtually nationwide. Plain-English service from TKS Financial Services."
         path="/services"
         jsonLd={services.map((s) => ({
           '@context': 'https://schema.org',
