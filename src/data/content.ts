@@ -32,7 +32,7 @@ export const services: Service[] = [
     ],
     expect:
       'We review the information you provide, look for the credits and deductions you legally qualify for (like the Child Tax Credit, Earned Income Credit, or education credits), prepare your federal and any required state return, and walk you through it before anything is filed.',
-    keywords: 'individual tax preparation Houston',
+    keywords: 'individual tax preparation Chicago',
   },
   {
     id: 'schedule-c',
@@ -52,7 +52,7 @@ export const services: Service[] = [
     ],
     expect:
       'We help you organize your income and expenses, identify legitimate business deductions, calculate self-employment tax, and explain what your numbers mean so you can plan better for next year. We also talk through estimated payments if they apply to you.',
-    keywords: 'Schedule C tax preparation Houston',
+    keywords: 'Schedule C tax preparation Chicago',
   },
   {
     id: 'gig-workers',
@@ -111,7 +111,7 @@ export const services: Service[] = [
     ],
     expect:
       'We explain how much of your Social Security may be taxable, review whether the standard deduction or itemizing works better for you, and go through your return line by line if you want us to. Virtual appointments can be done by phone or video, whichever is easier.',
-    keywords: 'tax preparation for seniors Houston',
+    keywords: 'tax preparation for seniors Chicago',
   },
   {
     id: 'prior-year',
@@ -229,7 +229,7 @@ export const faqs: FAQ[] = [
   {
     question: 'Can you prepare my return virtually?',
     answer:
-      'Yes. TKS is primarily a virtual practice. Appointments happen by phone or video, documents are shared through a secure client portal, and you sign electronically. You can be in Houston or anywhere in the U.S.',
+      'Yes. TKS is primarily a virtual practice. Appointments happen by phone or video, documents are shared through a secure client portal, and you sign electronically. You can be in Chicago or anywhere in the U.S.',
   },
   {
     question: 'What documents will I need?',
