@@ -36,8 +36,8 @@ export default function About() {
   return (
     <>
       <Seo
-        title="About Tikara — Houston Tax Preparer for Working Families"
-        description="Meet Tikara, founder of TKS Financial Services: a working mom, Chicago native, and Houston resident who makes tax filing feel manageable for busy individuals, families, gig workers, and small business owners."
+        title="About Tikara — Chicago Tax Preparer for Working Families"
+        description="Meet Tikara, founder of TKS Financial Services: a working mom and Chicago native who makes tax filing feel manageable for busy individuals, families, gig workers, and small business owners."
         path="/about"
         jsonLd={[
           {
@@ -46,7 +46,7 @@ export default function About() {
             name: siteConfig.founderName,
             jobTitle: 'Founder & Tax Preparer',
             worksFor: { '@id': `${siteConfig.siteUrl}/#business` },
-            homeLocation: { '@type': 'City', name: 'Houston, Texas' },
+            homeLocation: { '@type': 'City', name: 'Chicago, Illinois' },
           },
         ]}
       />
@@ -56,7 +56,7 @@ export default function About() {
           <span className="eyebrow">About</span>
           <h1>Meet Tikara</h1>
           <p className="lead">
-            A working mom, a Chicago native, a Houston resident, and the person who will
+            A working mom, a Chicago native, and the person who will
             actually pick up when you call about your taxes.
           </p>
         </div>
@@ -71,8 +71,8 @@ export default function About() {
             <h2>The short version</h2>
             <p>
               Tikara knows what it is like to juggle. Work, kids, the house, personal goals,
-              and the money that has to stretch across all of it. She grew up in Chicago, made
-              Houston home, and built TKS Financial Services for people whose lives look a lot
+              and the money that has to stretch across all of it. She grew up in Chicago, still
+              calls it home, and built TKS Financial Services for people whose lives look a lot
               like hers: full.
             </p>
             <p>
