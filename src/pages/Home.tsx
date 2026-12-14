@@ -26,8 +26,8 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Virtual Tax Preparation in Houston for Individuals, Families & Gig Workers"
-        description="TKS Financial Services provides convenient, judgment-free virtual tax preparation for busy individuals, working families, gig workers, beauty professionals, seniors, and small Schedule C business owners in Houston, Texas and nationwide."
+        title="Virtual Tax Preparation in Chicago for Individuals, Families & Gig Workers"
+        description="TKS Financial Services provides convenient, judgment-free virtual tax preparation for busy individuals, working families, gig workers, beauty professionals, seniors, and small Schedule C business owners in Chicago, Illinois and nationwide."
         path="/"
         jsonLd={[
           {
@@ -43,7 +43,7 @@ export default function Home() {
       <section className="hero" aria-labelledby="hero-title">
         <div className="container hero__inner">
           <div className="hero__copy">
-            <span className="eyebrow">Virtual tax preparation · Houston, Texas</span>
+            <span className="eyebrow">Virtual tax preparation · Chicago, Illinois</span>
             <h1 id="hero-title">Tax preparation that fits your real life.</h1>
             <p className="lead">
               TKS Financial Services provides convenient, judgment-free tax preparation for busy
@@ -195,7 +195,7 @@ export default function Home() {
             <span className="eyebrow">Meet Tikara</span>
             <h2 id="about-title">A working mom who gets it</h2>
             <p>
-              Tikara is a Chicago native now living in Houston, and a working mother who knows
+              Tikara is a Chicago native and a working mother who knows
               exactly how hard it is to keep work, kids, the household, personal goals, and
               money all moving in the same direction.
             </p>
