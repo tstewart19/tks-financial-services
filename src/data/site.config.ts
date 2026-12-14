@@ -49,7 +49,7 @@ export const siteConfig = {
    * All tax-document uploads must go through the portal — never email.
    */
   bookingUrl: 'TODO_BOOKING_URL',
-  clientPortalUrl: 'TODO_CLIENT_PORTAL_URL',
+  clientPortalUrl: 'https://form.jotform.com/263468675656172',
 
   /** Public site URL (used for SEO, sitemap, and social sharing). */
   siteUrl: 'TODO_https://www.tksfinancialservices.com',
