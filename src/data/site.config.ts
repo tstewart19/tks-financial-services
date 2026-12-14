@@ -25,10 +25,10 @@ export const siteConfig = {
   tagline: 'Tax preparation that fits your real life.',
 
   /** Location — city/state only. Never publish a home address. */
-  city: 'Houston',
-  state: 'Texas',
-  stateAbbr: 'TX',
-  serviceArea: 'Virtual tax preparation for clients in Houston, across Texas, and nationwide',
+  city: 'Chicago',
+  state: 'Illinois',
+  stateAbbr: 'IL',
+  serviceArea: 'Virtual tax preparation for clients in Chicago, across Illinois, and nationwide',
 
   /** Contact details */
   email: 'info.tksfinancialservicesllc@gmail.com',
@@ -37,8 +37,9 @@ export const siteConfig = {
 
   /** Business hours — edit freely. Shown in the footer and Contact page. */
   hours: [
-    { days: 'Monday – Friday', time: 'TODO_9:00 AM – 6:00 PM CT' },
-    { days: 'Saturday', time: 'TODO_By appointment' },
+    { days: 'Monday – Wednesday', time: '8:30 AM – 12:00 PM CT' },
+    { days: 'Thursday – Friday', time: '8:30 AM – 6:00 PM CT' },
+    { days: 'Saturday', time: 'By appointment only' },
     { days: 'Sunday', time: 'Closed' },
   ],
 
